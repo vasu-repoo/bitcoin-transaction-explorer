@@ -52,4 +52,4 @@ TEST_CASE("transaction serialization rejects invalid output values and input IDs
 
     transaction.outputs[0].value_satoshis = 1;
     REQUIRE_THROWS_AS(bitcoin::serialize_transaction(transaction), std::invalid_argument);
-}
+} // namespace

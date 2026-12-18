@@ -132,4 +132,4 @@ TEST_CASE("aggregate output value is bounded even when each output is valid") {
     REQUIRE_THROWS_AS(bitcoin::parse_transaction_hex(too_large_total), std::invalid_argument);
 }
 
-}  // namespace
+}  // for namespace
